@@ -1,10 +1,11 @@
-When you drive your car, buy a pair of sneakers or grill a steak, you contribute to the emission of carbon dioxide and other greenhouse gases into the atmosphere. It’s your carbon footprint. Many countries, institutions and companies have committed to reduce their emissions while the EU has even set the objective of being “climate neutral” by 2050. As an individual, you can also estimate your carbon footprint and reduce it. Discover how.
+KiWhen you drive your car, buy a pair of sneakers or grill a steak, you contribute to the emission of carbon dioxide and other greenhouse gases into the atmosphere. It’s your carbon footprint. Many countries, institutions and companies have committed to reduce their emissions while the EU has even set the objective of being “climate neutral” by 2050. As an individual, you can also estimate your carbon footprint and reduce it. Discover how.
 
 What is a carbon footprint?
 
 Greenhouse gases are emitted through the production and consumption of goods and services. Carbon footprint is a concept used to quantify the impact of an activity, a person or a country on climate change. 
 
 Why should you care?
+
 The world's seven billion people consume varying amounts of the planet's resources. According to the United Nations’ predictions, global population could reach 9.7 billion people by 2050, and over 11 billion by 2100. Growing populations drive up emissions and deplete the planet’s resources. 
 
 Increased greenhouse gas emissions have a direct impact on global warming. It accelerates climate change with disastrous effects on our planet. All of us can contribute to fighting global warming by making climate-friendly choices in our daily lives. 
