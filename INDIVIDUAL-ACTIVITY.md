@@ -18,4 +18,11 @@ Tourqe=T=F*d/2
               T=0.232*1000/9.81
 
              T=2.364kgcm
+2.find the power requirements to run the equipments given in the question.
+
+Ans.-
+  12V 2Amp power adaptor
+ 
+       
+
 
