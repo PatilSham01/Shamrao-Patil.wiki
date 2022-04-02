@@ -1,4 +1,5 @@
 1.find the torque required by the motor to pull the mass m.
+
 Ans.-
         Mass m=LHBp
                       =5*5*3*1
